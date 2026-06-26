@@ -1,0 +1,11 @@
+Emp_ID,Name,Department,Gender,Age,Experience,Salary,Attendance,Performance,Status
+101,Rahul,IT,Male,28,5,45000,92,Good,Active
+102,Neha,HR,Female,26,3,38000,95,Excellent,Active
+103,Amit,Finance,Male,35,10,60000,88,Good,Active
+104,Pooja,IT,Female,30,6,50000,85,Average,Active
+105,Rohit,Sales,Male,29,4,42000,90,Good,Active
+106,Sneha,HR,Female,32,8,55000,97,Excellent,Active
+107,Ankit,Finance,Male,40,15,75000,80,Average,Active
+108,Kiran,Sales,Male,27,2,35000,70,Poor,Inactive
+109,Riya,IT,Female,24,1,30000,98,Excellent,Active
+110,Mohit,Sales,Male,34,9,58000,89,Good,Active
